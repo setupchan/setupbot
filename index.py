@@ -476,7 +476,7 @@ async def _sleep_until_precise(target: datetime.datetime):
 
 async def _send_akeome_safe(ch):
     try:
-        await ch.send("あけおめ")
+        await ch.send("明けましておめでとうございます！！")
     except Exception as e:
         db_log("akeome_send_failed", f"channel={ch.id} | {e}", level="WARN")
 
